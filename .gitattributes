@@ -1,0 +1,6 @@
+# Normalize EOL for all files that Git considers text files.
+* text=auto eol=lf
+# Only the addon goes into Asset Library downloads.
+/** export-ignore
+/addons !export-ignore
+/addons/** !export-ignore

@@ -1,5 +1,9 @@
 # Dungeon Combat Core for Godot 4
 
+![Training yard: a knight with a sword hits skeleton dummies, damage numbers pop up](screenshots/training_yard.gif)
+
+**Want it running in a minute?** The free [Dungeon Starter Pack](https://pimlo.itch.io/dungeon-starter-pack) is this core plus a playable training yard, animated characters with real hands, a sword, props and sounds: open it in Godot 4 and press F5.
+
 Four small, dependency-free GDScript building blocks for 3D melee combat:
 
 | Script | What it does |
